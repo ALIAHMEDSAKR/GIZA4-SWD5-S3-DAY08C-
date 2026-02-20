@@ -1,0 +1,29 @@
+﻿1- LinkedIn article about abstract class ? 
+linke : https://www.linkedin.com/posts/ali-ahmed515_dotnet-csharp-softwareengineering-activity-7430634677176209409-_sHc?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD7bpIYBdE-QS6K1VugLPUqm5vN0cv1NVbE
+2- What we mean by coding against interface rather than class ? and if u get it so 
+What we mean by code against abstraction not concreteness ? 
+3- What is abstraction as a guideline and how we can implement this through what we 
+have studied ? 
+A Class represents the Concreteness (the specific implementation).
+means your code should depend on a contract of what an object can do, rather than depending on the exact details of how the object does it.
+Why do we do this?
+
+Flexibility (Loose Coupling): You can easily swap out components without breaking the rest of your app.
+
+Maintainability: If you need to change how a specific shape calculates its area, you change it in the concrete class without touching the code that relies on the abstraction.
+As a general software design guideline, abstraction means hiding the complex reality while exposing only the essential parts.
+How to implement it in C#:
+Based on what you've studied, C# gives you two primary tools to enforce abstraction:
+
+Abstract Classes (abstract class): Used when you want to provide a common base with some shared implementation, but force child classes to fill in specific details. (Like your FactoryGeometricShape where Dimension1 was shared, but CalculateArea() was left blank for the child to figure out).
+
+Interfaces (interface): Used when you want to define a pure contract with zero implementation. Any class that implements the interface must write the code for those methods.
+
+BOUNS 
+2- what is operator overloading 
+Operator Overloading is a feature in C# that allows you to redefine how standard operators (+, -, *, ==, !=, etc.) behave when they are used with your own custom classes or structs.
+
+Normally, the compiler knows how to add two integers (5 + 3). But if you have a custom class called Box, and you try to do box1 + box2, the compiler will throw an error. It doesn't know how to "add" boxes. Operator overloading lets you teach it how.
+Operator Overloading is a feature in C# that allows you to redefine how standard operators (+, -, *, ==, !=, etc.) behave when they are used with your own custom classes or structs.
+
+Normally, the compiler knows how to add two integers (5 + 3). But if you have a custom class called Box, and you try to do box1 + box2, the compiler will throw an error. It doesn't know how to "add" boxes. Operator overloading lets you teach it how.
